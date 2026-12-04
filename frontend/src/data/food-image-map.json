@@ -1,0 +1,1294 @@
+{
+  "Bakery:Butter Croissant": {
+    "image": "bakery/butter-croissant-1.jpg",
+    "gallery": [
+      "bakery/butter-croissant-1.jpg",
+      "bakery/butter-croissant-2.jpg"
+    ],
+    "specialImage": "bakery/butter-croissant-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Bakery:Chocolate Muffin": {
+    "image": "bakery/chocolate-muffin-1.jpg",
+    "gallery": [
+      "bakery/chocolate-muffin-1.jpg",
+      "bakery/chocolate-muffin-2.jpg"
+    ],
+    "specialImage": "bakery/chocolate-muffin-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Bakery:Garlic Bread": {
+    "image": "bakery/garlic-bread-1.jpg",
+    "gallery": [
+      "bakery/garlic-bread-1.jpg",
+      "bakery/garlic-bread-2.jpg"
+    ],
+    "specialImage": "bakery/garlic-bread-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Bakery:Herb Bun": {
+    "image": "bakery/herb-bun-1.jpg",
+    "gallery": [
+      "bakery/herb-bun-1.jpg"
+    ],
+    "specialImage": "bakery/herb-bun-1.jpg",
+    "fallback": true,
+    "fallbackReason": "Photo title did not include a distinctive term from the food name."
+  },
+  "Bakery:Veg Puff": {
+    "image": "bakery/veg-puff-1.jpg",
+    "gallery": [
+      "bakery/veg-puff-1.jpg"
+    ],
+    "specialImage": "bakery/veg-puff-1.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Beverages:Cold Coffee": {
+    "image": "beverages/cold-coffee-1.jpg",
+    "gallery": [
+      "beverages/cold-coffee-1.jpg",
+      "beverages/cold-coffee-2.jpg"
+    ],
+    "specialImage": "beverages/cold-coffee-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Beverages:Fresh Lime Soda": {
+    "image": "beverages/fresh-lime-soda-1.jpg",
+    "gallery": [
+      "beverages/fresh-lime-soda-1.jpg"
+    ],
+    "specialImage": "beverages/fresh-lime-soda-1.jpg",
+    "fallback": true,
+    "fallbackReason": "Photo title did not include a distinctive term from the food name."
+  },
+  "Beverages:Mango Lassi": {
+    "image": "beverages/mango-lassi-1.jpg",
+    "gallery": [
+      "beverages/mango-lassi-1.jpg"
+    ],
+    "specialImage": "beverages/mango-lassi-1.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Beverages:Masala Chai": {
+    "image": "beverages/masala-chai-1.jpg",
+    "gallery": [
+      "beverages/masala-chai-1.jpg",
+      "beverages/masala-chai-2.jpg"
+    ],
+    "specialImage": "beverages/masala-chai-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Beverages:Mint Mojito": {
+    "image": "beverages/mint-mojito-1.png",
+    "gallery": [
+      "beverages/mint-mojito-1.png",
+      "beverages/mint-mojito-2.jpg"
+    ],
+    "specialImage": "beverages/mint-mojito-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Biryani:Chicken Biryani": {
+    "image": "biryani/chicken-biryani-1.jpg",
+    "gallery": [
+      "biryani/chicken-biryani-1.jpg",
+      "biryani/chicken-biryani-2.jpg"
+    ],
+    "specialImage": "biryani/chicken-biryani-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Biryani:Egg Biryani": {
+    "image": "biryani/egg-biryani-1.jpg",
+    "gallery": [
+      "biryani/egg-biryani-1.jpg",
+      "biryani/egg-biryani-2.jpg"
+    ],
+    "specialImage": "biryani/egg-biryani-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Biryani:Hyderabadi Biryani": {
+    "image": "biryani/hyderabadi-biryani-1.jpg",
+    "gallery": [
+      "biryani/hyderabadi-biryani-1.jpg",
+      "biryani/hyderabadi-biryani-2.jpg"
+    ],
+    "specialImage": "biryani/hyderabadi-biryani-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Biryani:Paneer Biryani": {
+    "image": "biryani/paneer-biryani-1.jpg",
+    "gallery": [
+      "biryani/paneer-biryani-1.jpg",
+      "biryani/paneer-biryani-2.jpg"
+    ],
+    "specialImage": "biryani/paneer-biryani-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Biryani:Veg Biryani": {
+    "image": "biryani/veg-biryani-1.jpg",
+    "gallery": [
+      "biryani/veg-biryani-1.jpg",
+      "biryani/veg-biryani-2.jpg"
+    ],
+    "specialImage": "biryani/veg-biryani-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Burger:Aloo Tikki": {
+    "image": "burger/aloo-tikki-1.jpg",
+    "gallery": [
+      "burger/aloo-tikki-1.jpg",
+      "burger/aloo-tikki-2.jpg"
+    ],
+    "specialImage": "burger/aloo-tikki-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Burger:Cheese Burger": {
+    "image": "burger/cheese-burger-1.jpg",
+    "gallery": [
+      "burger/cheese-burger-1.jpg",
+      "burger/cheese-burger-2.jpg"
+    ],
+    "specialImage": "burger/cheese-burger-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Burger:Chicken Smash Burger": {
+    "image": "burger/double-patty-2.jpg",
+    "gallery": [
+      "burger/double-patty-2.jpg"
+    ],
+    "specialImage": "burger/double-patty-2.jpg",
+    "fallback": true,
+    "fallbackReason": "No exact freely licensed photo was found; using a visually related burger dish."
+  },
+  "Burger:Double Patty": {
+    "image": "burger/double-patty-1.jpg",
+    "gallery": [
+      "burger/double-patty-1.jpg",
+      "burger/double-patty-2.jpg"
+    ],
+    "specialImage": "burger/double-patty-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Burger:Garden Veg Burger": {
+    "image": "burger/garden-veg-burger-1.jpg",
+    "gallery": [
+      "burger/garden-veg-burger-1.jpg"
+    ],
+    "specialImage": "burger/garden-veg-burger-1.jpg",
+    "fallback": true,
+    "fallbackReason": "Photo title did not include a distinctive term from the food name."
+  },
+  "Burger:Paneer Burger": {
+    "image": "burger/paneer-burger-1.jpg",
+    "gallery": [
+      "burger/paneer-burger-1.jpg",
+      "burger/paneer-burger-2.jpg"
+    ],
+    "specialImage": "burger/paneer-burger-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Burger:Veg Burger": {
+    "image": "burger/veg-burger-1.jpg",
+    "gallery": [
+      "burger/veg-burger-1.jpg",
+      "burger/veg-burger-2.jpg"
+    ],
+    "specialImage": "burger/veg-burger-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Cakes:Black Forest Cake": {
+    "image": "cakes/black-forest-cake-1.jpg",
+    "gallery": [
+      "cakes/black-forest-cake-1.jpg",
+      "cakes/black-forest-cake-2.jpg"
+    ],
+    "specialImage": "cakes/black-forest-cake-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Cakes:Butterscotch Cake": {
+    "image": "cakes/butterscotch-cake-1.jpg",
+    "gallery": [
+      "cakes/butterscotch-cake-1.jpg",
+      "cakes/butterscotch-cake-2.jpg"
+    ],
+    "specialImage": "cakes/butterscotch-cake-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Cakes:Chocolate Truffle Cake": {
+    "image": "cakes/chocolate-truffle-cake-1.jpg",
+    "gallery": [
+      "cakes/chocolate-truffle-cake-1.jpg",
+      "cakes/chocolate-truffle-cake-2.jpg"
+    ],
+    "specialImage": "cakes/chocolate-truffle-cake-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Cakes:Fruit Cake": {
+    "image": "cakes/fruit-cake-1.jpg",
+    "gallery": [
+      "cakes/fruit-cake-1.jpg",
+      "cakes/fruit-cake-2.jpg"
+    ],
+    "specialImage": "cakes/fruit-cake-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Cakes:Red Velvet Cake": {
+    "image": "cakes/red-velvet-cake-1.jpg",
+    "gallery": [
+      "cakes/red-velvet-cake-1.jpg",
+      "cakes/red-velvet-cake-2.jpg"
+    ],
+    "specialImage": "cakes/red-velvet-cake-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Chaat:Aloo Tikki Chaat": {
+    "image": "chaat/aloo-tikki-chaat-1.jpg",
+    "gallery": [
+      "chaat/aloo-tikki-chaat-1.jpg",
+      "chaat/aloo-tikki-chaat-2.jpg"
+    ],
+    "specialImage": "chaat/aloo-tikki-chaat-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Chaat:Bhel Puri": {
+    "image": "chaat/bhel-puri-1.jpg",
+    "gallery": [
+      "chaat/bhel-puri-1.jpg",
+      "chaat/bhel-puri-2.jpg"
+    ],
+    "specialImage": "chaat/bhel-puri-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Chaat:Dahi Papdi": {
+    "image": "chaat/dahi-papdi-1.jpg",
+    "gallery": [
+      "chaat/dahi-papdi-1.jpg",
+      "chaat/dahi-papdi-2.jpg"
+    ],
+    "specialImage": "chaat/dahi-papdi-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Chaat:Pani Puri": {
+    "image": "chaat/pani-puri-1.jpg",
+    "gallery": [
+      "chaat/pani-puri-1.jpg",
+      "chaat/pani-puri-2.jpg"
+    ],
+    "specialImage": "chaat/pani-puri-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Chaat:Samosa Chaat": {
+    "image": "chaat/samosa-chaat-1.jpg",
+    "gallery": [
+      "chaat/samosa-chaat-1.jpg",
+      "chaat/samosa-chaat-2.jpg"
+    ],
+    "specialImage": "chaat/samosa-chaat-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Chinese:Chilli Chicken": {
+    "image": "chinese/chilli-chicken-1.jpg",
+    "gallery": [
+      "chinese/chilli-chicken-1.jpg",
+      "chinese/chilli-chicken-2.jpg"
+    ],
+    "specialImage": "chinese/chilli-chicken-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Chinese:Crispy Veg Spring Rolls": {
+    "image": "chinese/crispy-veg-spring-rolls-1.jpg",
+    "gallery": [
+      "chinese/crispy-veg-spring-rolls-1.jpg"
+    ],
+    "specialImage": "chinese/crispy-veg-spring-rolls-1.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Chinese:Fried Rice": {
+    "image": "chinese/fried-rice-1.jpg",
+    "gallery": [
+      "chinese/fried-rice-1.jpg",
+      "chinese/fried-rice-2.jpg"
+    ],
+    "specialImage": "chinese/fried-rice-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Chinese:Manchurian": {
+    "image": "chinese/manchurian-1.jpg",
+    "gallery": [
+      "chinese/manchurian-1.jpg",
+      "chinese/manchurian-2.jpg"
+    ],
+    "specialImage": "chinese/manchurian-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Chinese:Schezwan Noodles": {
+    "image": "chinese/schezwan-noodles-1.jpg",
+    "gallery": [
+      "chinese/schezwan-noodles-1.jpg",
+      "chinese/schezwan-noodles-2.jpg"
+    ],
+    "specialImage": "chinese/schezwan-noodles-2.jpg",
+    "fallback": true,
+    "fallbackReason": "Photo title did not include a distinctive term from the food name."
+  },
+  "Chinese:Spring Rolls": {
+    "image": "chinese/spring-rolls-1.jpg",
+    "gallery": [
+      "chinese/spring-rolls-1.jpg",
+      "chinese/spring-rolls-2.jpg"
+    ],
+    "specialImage": "chinese/spring-rolls-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Desserts:Cheesecake": {
+    "image": "desserts/cheesecake-1.jpg",
+    "gallery": [
+      "desserts/cheesecake-1.jpg",
+      "desserts/cheesecake-2.jpg"
+    ],
+    "specialImage": "desserts/cheesecake-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Desserts:Chocolate Brownie": {
+    "image": "desserts/chocolate-brownie-1.jpg",
+    "gallery": [
+      "desserts/chocolate-brownie-1.jpg",
+      "desserts/chocolate-brownie-2.jpg"
+    ],
+    "specialImage": "desserts/chocolate-brownie-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Desserts:Gulab Jamun": {
+    "image": "desserts/gulab-jamun-1.jpg",
+    "gallery": [
+      "desserts/gulab-jamun-1.jpg",
+      "desserts/gulab-jamun-2.png"
+    ],
+    "specialImage": "desserts/gulab-jamun-2.png",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Desserts:Ice Cream Dessert": {
+    "image": "desserts/ice-cream-dessert-1.jpg",
+    "gallery": [
+      "desserts/ice-cream-dessert-1.jpg",
+      "desserts/ice-cream-dessert-2.jpg"
+    ],
+    "specialImage": "desserts/ice-cream-dessert-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Desserts:Rasmalai": {
+    "image": "desserts/rasmalai-1.jpg",
+    "gallery": [
+      "desserts/rasmalai-1.jpg",
+      "desserts/rasmalai-2.jpg"
+    ],
+    "specialImage": "desserts/rasmalai-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Fried Rice:Chicken Fried Rice": {
+    "image": "fried-rice/chicken-fried-rice-1.jpg",
+    "gallery": [
+      "fried-rice/chicken-fried-rice-1.jpg",
+      "fried-rice/chicken-fried-rice-2.jpg"
+    ],
+    "specialImage": "fried-rice/chicken-fried-rice-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Fried Rice:Chilli Garlic Rice": {
+    "image": "fried-rice/chilli-garlic-rice-1.jpg",
+    "gallery": [
+      "fried-rice/chilli-garlic-rice-1.jpg",
+      "fried-rice/chilli-garlic-rice-2.jpg"
+    ],
+    "specialImage": "fried-rice/chilli-garlic-rice-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Fried Rice:Egg Fried Rice": {
+    "image": "fried-rice/egg-fried-rice-1.jpg",
+    "gallery": [
+      "fried-rice/egg-fried-rice-1.jpg",
+      "fried-rice/egg-fried-rice-2.jpg"
+    ],
+    "specialImage": "fried-rice/egg-fried-rice-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Fried Rice:Schezwan Rice": {
+    "image": "fried-rice/schezwan-rice-1.jpg",
+    "gallery": [
+      "fried-rice/schezwan-rice-1.jpg",
+      "fried-rice/schezwan-rice-2.jpg"
+    ],
+    "specialImage": "fried-rice/schezwan-rice-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Fried Rice:Veg Fried Rice": {
+    "image": "fried-rice/veg-fried-rice-1.jpg",
+    "gallery": [
+      "fried-rice/veg-fried-rice-1.jpg",
+      "fried-rice/veg-fried-rice-2.jpg"
+    ],
+    "specialImage": "fried-rice/veg-fried-rice-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Ice Cream:Butter Scotch Scoop": {
+    "image": "ice-cream/butter-scotch-scoop-1.jpg",
+    "gallery": [
+      "ice-cream/butter-scotch-scoop-1.jpg"
+    ],
+    "specialImage": "ice-cream/butter-scotch-scoop-1.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Ice Cream:Chocolate Scoop": {
+    "image": "ice-cream/chocolate-scoop-1.jpg",
+    "gallery": [
+      "ice-cream/chocolate-scoop-1.jpg",
+      "ice-cream/chocolate-scoop-2.jpg"
+    ],
+    "specialImage": "ice-cream/chocolate-scoop-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Ice Cream:Dry Fruit Sundae": {
+    "image": "ice-cream/dry-fruit-sundae-1.jpg",
+    "gallery": [
+      "ice-cream/dry-fruit-sundae-1.jpg"
+    ],
+    "specialImage": "ice-cream/dry-fruit-sundae-1.jpg",
+    "fallback": true,
+    "fallbackReason": "Photo title did not include a distinctive term from the food name."
+  },
+  "Ice Cream:Mango Sorbet": {
+    "image": "ice-cream/mango-sorbet-1.jpg",
+    "gallery": [
+      "ice-cream/mango-sorbet-1.jpg",
+      "ice-cream/mango-sorbet-2.jpg"
+    ],
+    "specialImage": "ice-cream/mango-sorbet-2.jpg",
+    "fallback": true,
+    "fallbackReason": "Photo title did not include a distinctive term from the food name."
+  },
+  "Ice Cream:Vanilla Scoop": {
+    "image": "ice-cream/vanilla-scoop-1.jpg",
+    "gallery": [
+      "ice-cream/vanilla-scoop-1.jpg",
+      "ice-cream/vanilla-scoop-2.jpg"
+    ],
+    "specialImage": "ice-cream/vanilla-scoop-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Kebab:Chicken Chap": {
+    "image": "kebab/chicken-chap-1.jpg",
+    "gallery": [
+      "kebab/chicken-chap-1.jpg"
+    ],
+    "specialImage": "kebab/chicken-chap-1.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Kebab:Galouti Kebab": {
+    "image": "kebab/galouti-kebab-1.jpg",
+    "gallery": [
+      "kebab/galouti-kebab-1.jpg",
+      "kebab/galouti-kebab-2.jpg"
+    ],
+    "specialImage": "kebab/galouti-kebab-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Kebab:Paneer Kebab": {
+    "image": "kebab/paneer-kebab-1.jpg",
+    "gallery": [
+      "kebab/paneer-kebab-1.jpg",
+      "kebab/paneer-kebab-2.jpg"
+    ],
+    "specialImage": "kebab/paneer-kebab-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Kebab:Reshmi Kebab": {
+    "image": "kebab/reshmi-kebab-1.jpg",
+    "gallery": [
+      "kebab/reshmi-kebab-1.jpg",
+      "kebab/reshmi-kebab-2.jpg"
+    ],
+    "specialImage": "kebab/reshmi-kebab-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Kebab:Seekh Kebab": {
+    "image": "kebab/seekh-kebab-1.jpg",
+    "gallery": [
+      "kebab/seekh-kebab-1.jpg",
+      "kebab/seekh-kebab-2.jpg"
+    ],
+    "specialImage": "kebab/seekh-kebab-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Momos:Chicken Momos": {
+    "image": "momos/chicken-momos-1.jpg",
+    "gallery": [
+      "momos/chicken-momos-1.jpg",
+      "momos/chicken-momos-2.jpg"
+    ],
+    "specialImage": "momos/chicken-momos-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Momos:Kurkure Momos": {
+    "image": "momos/tandoori-momos-2.jpg",
+    "gallery": [
+      "momos/tandoori-momos-2.jpg"
+    ],
+    "specialImage": "momos/tandoori-momos-2.jpg",
+    "fallback": true,
+    "fallbackReason": "No exact freely licensed photo was found; using a visually related momos dish."
+  },
+  "Momos:Paneer Momos": {
+    "image": "momos/paneer-momos-1.jpg",
+    "gallery": [
+      "momos/paneer-momos-1.jpg",
+      "momos/paneer-momos-2.jpg"
+    ],
+    "specialImage": "momos/paneer-momos-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Momos:Steamed Veg Momos": {
+    "image": "momos/steamed-veg-momos-1.jpg",
+    "gallery": [
+      "momos/steamed-veg-momos-1.jpg",
+      "momos/steamed-veg-momos-2.jpg"
+    ],
+    "specialImage": "momos/steamed-veg-momos-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Momos:Tandoori Momos": {
+    "image": "momos/tandoori-momos-1.jpg",
+    "gallery": [
+      "momos/tandoori-momos-1.jpg",
+      "momos/tandoori-momos-2.jpg"
+    ],
+    "specialImage": "momos/tandoori-momos-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Noodles:Chicken Hakka Noodles": {
+    "image": "noodles/chicken-hakka-noodles-1.jpg",
+    "gallery": [
+      "noodles/chicken-hakka-noodles-1.jpg",
+      "noodles/chicken-hakka-noodles-2.jpg"
+    ],
+    "specialImage": "noodles/chicken-hakka-noodles-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Noodles:Chilli Chicken Noodles": {
+    "image": "noodles/chilli-chicken-noodles-1.jpg",
+    "gallery": [
+      "noodles/chilli-chicken-noodles-1.jpg",
+      "noodles/chilli-chicken-noodles-2.jpg"
+    ],
+    "specialImage": "noodles/chilli-chicken-noodles-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Noodles:Chilli Garlic Noodles": {
+    "image": "noodles/chilli-garlic-noodles-1.jpg",
+    "gallery": [
+      "noodles/chilli-garlic-noodles-1.jpg",
+      "noodles/chilli-garlic-noodles-2.jpg"
+    ],
+    "specialImage": "noodles/chilli-garlic-noodles-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Noodles:Hakka Noodles": {
+    "image": "noodles/hakka-noodles-1.jpg",
+    "gallery": [
+      "noodles/hakka-noodles-1.jpg",
+      "noodles/hakka-noodles-2.jpg"
+    ],
+    "specialImage": "noodles/hakka-noodles-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Noodles:Schezwan Noodles": {
+    "image": "noodles/schezwan-noodles-1.jpg",
+    "gallery": [
+      "noodles/schezwan-noodles-1.jpg",
+      "noodles/schezwan-noodles-2.jpg"
+    ],
+    "specialImage": "noodles/schezwan-noodles-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Noodles:Veg Pan Noodles": {
+    "image": "noodles/hakka-noodles-1.jpg",
+    "gallery": [
+      "noodles/hakka-noodles-1.jpg"
+    ],
+    "specialImage": "noodles/hakka-noodles-1.jpg",
+    "fallback": true,
+    "fallbackReason": "No exact freely licensed photo was found; using a visually related noodles dish."
+  },
+  "North Indian:Chicken Curry": {
+    "image": "north-indian/chicken-curry-1.jpg",
+    "gallery": [
+      "north-indian/chicken-curry-1.jpg",
+      "north-indian/chicken-curry-2.jpg"
+    ],
+    "specialImage": "north-indian/chicken-curry-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "North Indian:Chole Masala": {
+    "image": "north-indian/chole-masala-1.jpg",
+    "gallery": [
+      "north-indian/chole-masala-1.jpg",
+      "north-indian/chole-masala-2.jpg"
+    ],
+    "specialImage": "north-indian/chole-masala-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "North Indian:Dal Makhani": {
+    "image": "north-indian/dal-makhani-1.jpg",
+    "gallery": [
+      "north-indian/dal-makhani-1.jpg",
+      "north-indian/dal-makhani-2.jpg"
+    ],
+    "specialImage": "north-indian/dal-makhani-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "North Indian:Paneer Butter Masala": {
+    "image": "north-indian/paneer-butter-masala-1.jpg",
+    "gallery": [
+      "north-indian/paneer-butter-masala-1.jpg",
+      "north-indian/paneer-butter-masala-2.jpg"
+    ],
+    "specialImage": "north-indian/paneer-butter-masala-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "North Indian:Veg Kadai": {
+    "image": "north-indian/chole-masala-1.jpg",
+    "gallery": [
+      "north-indian/chole-masala-1.jpg"
+    ],
+    "specialImage": "north-indian/chole-masala-1.jpg",
+    "fallback": true,
+    "fallbackReason": "No exact freely licensed photo was found; using a visually related north indian dish."
+  },
+  "Paratha:Aloo Paratha": {
+    "image": "paratha/aloo-paratha-1.jpg",
+    "gallery": [
+      "paratha/aloo-paratha-1.jpg",
+      "paratha/aloo-paratha-2.jpg"
+    ],
+    "specialImage": "paratha/aloo-paratha-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Paratha:Laccha Paratha": {
+    "image": "paratha/laccha-paratha-1.jpg",
+    "gallery": [
+      "paratha/laccha-paratha-1.jpg",
+      "paratha/laccha-paratha-2.jpg"
+    ],
+    "specialImage": "paratha/laccha-paratha-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Paratha:Methi Paratha": {
+    "image": "paratha/methi-paratha-1.jpg",
+    "gallery": [
+      "paratha/methi-paratha-1.jpg",
+      "paratha/methi-paratha-2.jpg"
+    ],
+    "specialImage": "paratha/methi-paratha-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Paratha:Mixed Veg Paratha": {
+    "image": "paratha/mixed-veg-paratha-1.jpg",
+    "gallery": [
+      "paratha/mixed-veg-paratha-1.jpg"
+    ],
+    "specialImage": "paratha/mixed-veg-paratha-1.jpg",
+    "fallback": true,
+    "fallbackReason": "Photo title did not include a distinctive term from the food name."
+  },
+  "Paratha:Paneer Paratha": {
+    "image": "paratha/paneer-paratha-1.jpeg",
+    "gallery": [
+      "paratha/paneer-paratha-1.jpeg",
+      "paratha/paneer-paratha-2.jpg"
+    ],
+    "specialImage": "paratha/paneer-paratha-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Pasta:Arrabbiata Pasta": {
+    "image": "pasta/arrabbiata-pasta-1.jpg",
+    "gallery": [
+      "pasta/arrabbiata-pasta-1.jpg",
+      "pasta/arrabbiata-pasta-2.jpg"
+    ],
+    "specialImage": "pasta/arrabbiata-pasta-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Pasta:Creamy Mushroom Pasta": {
+    "image": "pasta/creamy-mushroom-pasta-1.jpg",
+    "gallery": [
+      "pasta/creamy-mushroom-pasta-1.jpg",
+      "pasta/creamy-mushroom-pasta-2.jpg"
+    ],
+    "specialImage": "pasta/creamy-mushroom-pasta-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Pasta:Pesto Pasta": {
+    "image": "pasta/pesto-pasta-1.jpg",
+    "gallery": [
+      "pasta/pesto-pasta-1.jpg",
+      "pasta/pesto-pasta-2.jpg"
+    ],
+    "specialImage": "pasta/pesto-pasta-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Pasta:Pink Sauce Pasta": {
+    "image": "pasta/pink-sauce-pasta-1.jpg",
+    "gallery": [
+      "pasta/pink-sauce-pasta-1.jpg",
+      "pasta/pink-sauce-pasta-2.jpg"
+    ],
+    "specialImage": "pasta/pink-sauce-pasta-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Pasta:White Sauce Pasta": {
+    "image": "pasta/white-sauce-pasta-1.jpg",
+    "gallery": [
+      "pasta/white-sauce-pasta-1.jpg",
+      "pasta/white-sauce-pasta-2.jpg"
+    ],
+    "specialImage": "pasta/white-sauce-pasta-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Pizza:Cheese Burst": {
+    "image": "pizza/cheese-burst-1.jpg",
+    "gallery": [
+      "pizza/cheese-burst-1.jpg",
+      "pizza/cheese-burst-2.jpg"
+    ],
+    "specialImage": "pizza/cheese-burst-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Pizza:Classic Margherita": {
+    "image": "pizza/classic-margherita-1.jpg",
+    "gallery": [
+      "pizza/classic-margherita-1.jpg",
+      "pizza/classic-margherita-2.jpg"
+    ],
+    "specialImage": "pizza/classic-margherita-2.jpg",
+    "fallback": true,
+    "fallbackReason": "Photo title did not include a distinctive term from the food name."
+  },
+  "Pizza:Farmhouse": {
+    "image": "pizza/farmhouse-1.jpg",
+    "gallery": [
+      "pizza/farmhouse-1.jpg",
+      "pizza/farmhouse-2.jpg"
+    ],
+    "specialImage": "pizza/farmhouse-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Pizza:Peppy Paneer": {
+    "image": "pizza/farmhouse-2.jpg",
+    "gallery": [
+      "pizza/farmhouse-2.jpg"
+    ],
+    "specialImage": "pizza/farmhouse-2.jpg",
+    "fallback": true,
+    "fallbackReason": "No exact freely licensed photo was found; using a visually related pizza dish."
+  },
+  "Pizza:Tandoori Chicken Pizza": {
+    "image": "pizza/tandoori-chicken-pizza-1.jpg",
+    "gallery": [
+      "pizza/tandoori-chicken-pizza-1.jpg",
+      "pizza/tandoori-chicken-pizza-2.jpg"
+    ],
+    "specialImage": "pizza/tandoori-chicken-pizza-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Pizza:Veggie Supreme": {
+    "image": "pizza/veggie-supreme-1.jpg",
+    "gallery": [
+      "pizza/veggie-supreme-1.jpg"
+    ],
+    "specialImage": "pizza/veggie-supreme-1.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Rolls:Chicken Kathi Roll": {
+    "image": "rolls/chicken-kathi-roll-1.jpg",
+    "gallery": [
+      "rolls/chicken-kathi-roll-1.jpg"
+    ],
+    "specialImage": "rolls/chicken-kathi-roll-1.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Rolls:Double Roll": {
+    "image": "rolls/paneer-roll-2.jpg",
+    "gallery": [
+      "rolls/paneer-roll-2.jpg"
+    ],
+    "specialImage": "rolls/paneer-roll-2.jpg",
+    "fallback": true,
+    "fallbackReason": "The available Commons result showed a packaged sushi hand roll; replaced with a locally relevant Indian-style roll fallback."
+  },
+  "Rolls:Egg Roll": {
+    "image": "rolls/egg-roll-1.jpg",
+    "gallery": [
+      "rolls/egg-roll-1.jpg",
+      "rolls/egg-roll-2.jpg"
+    ],
+    "specialImage": "rolls/egg-roll-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Rolls:Paneer Roll": {
+    "image": "rolls/paneer-roll-1.jpg",
+    "gallery": [
+      "rolls/paneer-roll-1.jpg",
+      "rolls/paneer-roll-2.jpg"
+    ],
+    "specialImage": "rolls/paneer-roll-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Rolls:Veg Spring Roll": {
+    "image": "rolls/veg-spring-roll-1.jpg",
+    "gallery": [
+      "rolls/veg-spring-roll-1.jpg",
+      "rolls/veg-spring-roll-2.jpg"
+    ],
+    "specialImage": "rolls/veg-spring-roll-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Sandwich:Club Sandwich": {
+    "image": "sandwich/club-sandwich-1.jpg",
+    "gallery": [
+      "sandwich/club-sandwich-1.jpg",
+      "sandwich/club-sandwich-2.jpg"
+    ],
+    "specialImage": "sandwich/club-sandwich-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Sandwich:Corn Sandwich": {
+    "image": "sandwich/corn-sandwich-1.jpeg",
+    "gallery": [
+      "sandwich/corn-sandwich-1.jpeg",
+      "sandwich/corn-sandwich-2.jpg"
+    ],
+    "specialImage": "sandwich/corn-sandwich-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Sandwich:Grilled Cheese": {
+    "image": "sandwich/grilled-cheese-1.jpg",
+    "gallery": [
+      "sandwich/grilled-cheese-1.jpg",
+      "sandwich/grilled-cheese-2.jpg"
+    ],
+    "specialImage": "sandwich/grilled-cheese-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Sandwich:Grilled Cheese Sandwich": {
+    "image": "sandwich/grilled-cheese-sandwich-1.jpg",
+    "gallery": [
+      "sandwich/grilled-cheese-sandwich-1.jpg",
+      "sandwich/grilled-cheese-sandwich-2.jpg"
+    ],
+    "specialImage": "sandwich/grilled-cheese-sandwich-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Sandwich:Paneer Tikka Sandwich": {
+    "image": "sandwich/paneer-tikka-sandwich-1.jpg",
+    "gallery": [
+      "sandwich/paneer-tikka-sandwich-1.jpg"
+    ],
+    "specialImage": "sandwich/paneer-tikka-sandwich-1.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Sandwich:Veg Toastie": {
+    "image": "sandwich/grilled-cheese-2.jpg",
+    "gallery": [
+      "sandwich/grilled-cheese-2.jpg"
+    ],
+    "specialImage": "sandwich/grilled-cheese-2.jpg",
+    "fallback": true,
+    "fallbackReason": "No exact freely licensed photo was found; using a visually related sandwich dish."
+  },
+  "Seafood:Crab Masala": {
+    "image": "seafood/crab-masala-1.jpg",
+    "gallery": [
+      "seafood/crab-masala-1.jpg",
+      "seafood/crab-masala-2.jpg"
+    ],
+    "specialImage": "seafood/crab-masala-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Seafood:Fish Fry": {
+    "image": "seafood/fish-fry-1.jpg",
+    "gallery": [
+      "seafood/fish-fry-1.jpg",
+      "seafood/fish-fry-2.jpg"
+    ],
+    "specialImage": "seafood/fish-fry-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Seafood:Fish Tikka": {
+    "image": "seafood/fish-tikka-1.jpg",
+    "gallery": [
+      "seafood/fish-tikka-1.jpg"
+    ],
+    "specialImage": "seafood/fish-tikka-1.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Seafood:Prawn Curry": {
+    "image": "seafood/prawn-curry-1.jpg",
+    "gallery": [
+      "seafood/prawn-curry-1.jpg",
+      "seafood/prawn-curry-2.jpg"
+    ],
+    "specialImage": "seafood/prawn-curry-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Seafood:Prawn Rice Bowl": {
+    "image": "seafood/prawn-rice-bowl-1.jpg",
+    "gallery": [
+      "seafood/prawn-rice-bowl-1.jpg"
+    ],
+    "specialImage": "seafood/prawn-rice-bowl-1.jpg",
+    "fallback": true,
+    "fallbackReason": "Photo title did not include a distinctive term from the food name."
+  },
+  "Snacks:Cheese Nuggets": {
+    "image": "snacks/onion-rings-2.jpg",
+    "gallery": [
+      "snacks/onion-rings-2.jpg"
+    ],
+    "specialImage": "snacks/onion-rings-2.jpg",
+    "fallback": true,
+    "fallbackReason": "The only matching Commons result was a pizza photo; replaced with a relevant fried snack fallback."
+  },
+  "Snacks:French Fries": {
+    "image": "snacks/french-fries-1.jpg",
+    "gallery": [
+      "snacks/french-fries-1.jpg",
+      "snacks/french-fries-2.jpg"
+    ],
+    "specialImage": "snacks/french-fries-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Snacks:Masala Papad": {
+    "image": "snacks/masala-papad-1.jpg",
+    "gallery": [
+      "snacks/masala-papad-1.jpg",
+      "snacks/masala-papad-2.jpg"
+    ],
+    "specialImage": "snacks/masala-papad-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Snacks:Onion Rings": {
+    "image": "snacks/onion-rings-1.jpg",
+    "gallery": [
+      "snacks/onion-rings-1.jpg",
+      "snacks/onion-rings-2.jpg"
+    ],
+    "specialImage": "snacks/onion-rings-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Snacks:Peri Peri Fries": {
+    "image": "snacks/peri-peri-fries-1.jpg",
+    "gallery": [
+      "snacks/peri-peri-fries-1.jpg"
+    ],
+    "specialImage": "snacks/peri-peri-fries-1.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "South Indian:Idli Sambar": {
+    "image": "south-indian/idli-sambar-1.jpg",
+    "gallery": [
+      "south-indian/idli-sambar-1.jpg",
+      "south-indian/idli-sambar-2.jpg"
+    ],
+    "specialImage": "south-indian/idli-sambar-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "South Indian:Masala Dosa": {
+    "image": "south-indian/masala-dosa-1.jpg",
+    "gallery": [
+      "south-indian/masala-dosa-1.jpg",
+      "south-indian/masala-dosa-2.jpg"
+    ],
+    "specialImage": "south-indian/masala-dosa-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "South Indian:Onion Rava Dosa": {
+    "image": "south-indian/onion-rava-dosa-1.jpg",
+    "gallery": [
+      "south-indian/onion-rava-dosa-1.jpg",
+      "south-indian/onion-rava-dosa-2.jpg"
+    ],
+    "specialImage": "south-indian/onion-rava-dosa-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "South Indian:Uttapam": {
+    "image": "south-indian/uttapam-1.jpg",
+    "gallery": [
+      "south-indian/uttapam-1.jpg",
+      "south-indian/uttapam-2.jpg"
+    ],
+    "specialImage": "south-indian/uttapam-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "South Indian:Vada": {
+    "image": "south-indian/vada-1.jpg",
+    "gallery": [
+      "south-indian/vada-1.jpg",
+      "south-indian/vada-2.jpg"
+    ],
+    "specialImage": "south-indian/vada-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Street Food:Dabeli": {
+    "image": "street-food/dabeli-1.jpg",
+    "gallery": [
+      "street-food/dabeli-1.jpg",
+      "street-food/dabeli-2.jpg"
+    ],
+    "specialImage": "street-food/dabeli-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Street Food:Kachori": {
+    "image": "street-food/kachori-1.jpg",
+    "gallery": [
+      "street-food/kachori-1.jpg",
+      "street-food/kachori-2.jpg"
+    ],
+    "specialImage": "street-food/kachori-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Street Food:Pav Bhaji": {
+    "image": "street-food/pav-bhaji-1.jpg",
+    "gallery": [
+      "street-food/pav-bhaji-1.jpg",
+      "street-food/pav-bhaji-2.jpg"
+    ],
+    "specialImage": "street-food/pav-bhaji-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Street Food:Samosa": {
+    "image": "street-food/samosa-1.jpg",
+    "gallery": [
+      "street-food/samosa-1.jpg",
+      "street-food/samosa-2.jpg"
+    ],
+    "specialImage": "street-food/samosa-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Street Food:Vada Pav": {
+    "image": "street-food/vada-pav-1.jpg",
+    "gallery": [
+      "street-food/vada-pav-1.jpg",
+      "street-food/vada-pav-2.jpg"
+    ],
+    "specialImage": "street-food/vada-pav-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Tandoori:Chicken Seekh": {
+    "image": "tandoori/chicken-seekh-1.jpg",
+    "gallery": [
+      "tandoori/chicken-seekh-1.jpg",
+      "tandoori/chicken-seekh-2.jpg"
+    ],
+    "specialImage": "tandoori/chicken-seekh-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Tandoori:Malai Tikka": {
+    "image": "tandoori/paneer-tikka-2.jpg",
+    "gallery": [
+      "tandoori/paneer-tikka-2.jpg"
+    ],
+    "specialImage": "tandoori/paneer-tikka-2.jpg",
+    "fallback": true,
+    "fallbackReason": "No exact freely licensed photo was found; using a visually related tandoori dish."
+  },
+  "Tandoori:Masala Fried Chicken": {
+    "image": "tandoori/masala-fried-chicken-1.jpg",
+    "gallery": [
+      "tandoori/masala-fried-chicken-1.jpg"
+    ],
+    "specialImage": "tandoori/masala-fried-chicken-1.jpg",
+    "fallback": true,
+    "fallbackReason": "Photo title did not include a distinctive term from the food name."
+  },
+  "Tandoori:Paneer Tikka": {
+    "image": "tandoori/paneer-tikka-1.jpg",
+    "gallery": [
+      "tandoori/paneer-tikka-1.jpg",
+      "tandoori/paneer-tikka-2.jpg"
+    ],
+    "specialImage": "tandoori/paneer-tikka-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Tandoori:Tandoori Chicken": {
+    "image": "tandoori/tandoori-chicken-1.jpg",
+    "gallery": [
+      "tandoori/tandoori-chicken-1.jpg",
+      "tandoori/tandoori-chicken-2.jpg"
+    ],
+    "specialImage": "tandoori/tandoori-chicken-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Tandoori:Tandoori Mushroom": {
+    "image": "tandoori/tandoori-mushroom-1.jpg",
+    "gallery": [
+      "tandoori/tandoori-mushroom-1.jpg",
+      "tandoori/tandoori-mushroom-2.jpg"
+    ],
+    "specialImage": "tandoori/tandoori-mushroom-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Thali:Chicken Thali": {
+    "image": "thali/chicken-thali-1.jpg",
+    "gallery": [
+      "thali/chicken-thali-1.jpg",
+      "thali/chicken-thali-2.jpg"
+    ],
+    "specialImage": "thali/chicken-thali-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Thali:Executive Thali": {
+    "image": "thali/punjabi-thali-2.jpg",
+    "gallery": [
+      "thali/punjabi-thali-2.jpg"
+    ],
+    "specialImage": "thali/punjabi-thali-2.jpg",
+    "fallback": true,
+    "fallbackReason": "No exact freely licensed photo was found; using a visually related thali dish."
+  },
+  "Thali:Mini Veg Thali": {
+    "image": "thali/south-indian-thali-1.jpg",
+    "gallery": [
+      "thali/south-indian-thali-1.jpg"
+    ],
+    "specialImage": "thali/south-indian-thali-1.jpg",
+    "fallback": true,
+    "fallbackReason": "No exact freely licensed photo was found; using a visually related thali dish."
+  },
+  "Thali:Punjabi Thali": {
+    "image": "thali/punjabi-thali-1.jpg",
+    "gallery": [
+      "thali/punjabi-thali-1.jpg",
+      "thali/punjabi-thali-2.jpg"
+    ],
+    "specialImage": "thali/punjabi-thali-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  },
+  "Thali:South Indian Thali": {
+    "image": "thali/south-indian-thali-1.jpg",
+    "gallery": [
+      "thali/south-indian-thali-1.jpg",
+      "thali/south-indian-thali-2.jpg"
+    ],
+    "specialImage": "thali/south-indian-thali-2.jpg",
+    "fallback": false,
+    "fallbackReason": ""
+  }
+}

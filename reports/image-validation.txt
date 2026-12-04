@@ -1,0 +1,39 @@
+Foodie image validation
+Generated: 2026-11-26T08:59:13.619Z
+Active catalog products audited: 250
+Legacy product.json products audited: 15
+Total product records audited: 265
+Missing or invalid local image files: 0
+Products marked with an image fallback: 50
+Distinct image paths in active catalog: 216
+Distinct referenced images with recorded Commons attribution: 8
+Distinct referenced images without source attribution: 214
+Food-name match status: 10 verified from retained source records; 205 unverified; fallbacks are marked separately.
+Build: npm run build passed.
+Runtime smoke checks: homepage, product details/gallery, and restaurant details responded in Vite dev server.
+Known limitation: the retained source manifest contains attribution for only a subset of downloaded assets; unknown titles/authors/licenses are left blank in the audit rather than inferred.
+
+Final browser test report
+Generated: 2026-11-26
+
+PASS - Production build completed successfully.
+PASS - 25 application routes returned HTTP 200 through the Vite server.
+PASS - Product details loaded for Classic Margherita.
+PASS - Product gallery thumbnail navigation switched images.
+PASS - Product image zoom toggled on and off.
+PASS - Product wishlist add/remove behavior worked.
+PASS - Wishlist persisted and displayed Classic Margherita.
+PASS - Cart quantity increase updated item count and totals.
+PASS - Checkout protected-route redirect sent signed-out users to login.
+PASS - Demo customer signup completed and established a customer session.
+PASS - Checkout accepted delivery details and placed a demo order.
+PASS - Cart emptied after successful checkout.
+PASS - My Orders displayed the created order and item image.
+PASS - Order tracking displayed the order ID, progress, and Classic Margherita image.
+PASS - Restaurant details displayed the cuisine banner, logo, gallery, and menu image cards.
+PASS - Menu search for "Biryani" returned filtered results and clear search restored all 250 dishes.
+PASS - All 30 restaurant banners and logos were unique and readable.
+PASS - All 265 audited product records had readable local image files.
+
+Automated interaction limitation:
+- The menu category-chip click requires a stable viewport/header position; automated retries can be intercepted by overlapping fixed header content. Search and menu clear filtering were verified successfully. The category list remains horizontally visible and unchanged.

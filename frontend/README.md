@@ -1,0 +1,87 @@
+# Foodie
+
+Foodie is the existing React/Vite food-ordering interface with a separate FastAPI backend. The backend uses PostgreSQL, SQLAlchemy, Pydantic, Alembic, password hashing, JWT access tokens, and refresh-token cookies. No production/sample records are seeded; an empty database produces empty catalog and dashboard results.
+
+## Requirements
+
+- Node.js and npm
+- Python 3.11 or newer
+- PostgreSQL
+
+## Configure PostgreSQL and the backend
+
+Create a PostgreSQL database and user, then configure the backend:
+
+```powershell
+cd backend
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+Copy-Item .env.example .env
+```
+
+Edit `backend/.env` and set `DATABASE_URL` to the PostgreSQL connection string and `JWT_SECRET_KEY` to a long, unique secret. Keep `.env` private. `CORS_ORIGINS` defaults to the local frontend origins on ports 5173 and 5174 (`localhost` and `127.0.0.1`); update it if the frontend uses a different origin. For production, enable secure refresh cookies and serve the frontend and API over HTTPS.
+
+Apply database migrations and start the API:
+
+```powershell
+alembic upgrade head
+uvicorn app.main:app --reload
+```
+
+The API is available at `http://localhost:8000`; OpenAPI documentation is at `http://localhost:8000/docs`.
+
+## Configure and run the frontend
+
+From the project root:
+
+```powershell
+npm install
+```
+
+The default API base is `http://localhost:8000/api/v1`. To override it, create a root `.env.local` file:
+
+```text
+VITE_API_BASE_URL=http://localhost:8000/api/v1
+```
+
+Then start the frontend:
+
+```powershell
+npm run dev
+```
+
+Production build:
+
+```powershell
+npm run build
+```
+
+## Implemented API areas
+
+- Registration, login, logout, refresh, profile updates, password change, and role-protected endpoints.
+- Database-backed restaurant/product/category browsing and owner product/restaurant management, including product image upload.
+- User-scoped addresses, cart, coupons, wishlist, orders, cancellation, status history, invoice HTML, reviews, and notifications.
+- Admin dashboard queries, user/restaurant management, coupon management, and role-scoped restaurant and delivery operations.
+- Razorpay server endpoints that require provider credentials; the checkout UI currently offers cash on delivery only.
+
+All business data is read from PostgreSQL. There are no automatic demo accounts, catalog seed records, fake API fallbacks, or simulated payment successes.
+
+## Configuration and known gaps
+
+- A running PostgreSQL service, database, and valid credentials are required. No real PostgreSQL connection or migration application has been verified in this environment.
+- Razorpay credentials and webhook configuration are not provided. Online payment is not available in the checkout UI; no payment success is simulated.
+- Image upload uses the configured local upload directory. A production deployment still needs an appropriate persistent/shared storage and serving strategy.
+- Password reset email, support ticketing, profile-photo upload, and production deployment hardening/operations are not configured.
+- The database/API schema includes a wider set of restaurant-owner and delivery operations than the current UI exposes. Do not treat every requested dashboard workflow as complete.
+- No production dataset is included. Register accounts and use authorized API/dashboard workflows to add real records.
+
+## Tests
+
+Backend tests use an isolated in-memory SQLite database, not production data or a live PostgreSQL server. From `backend`:
+
+```powershell
+.\.venv\Scripts\python.exe -m pytest -q
+```
+
+The frontend production build is checked with `npm run build` from the project root.

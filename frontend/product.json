@@ -1,0 +1,234 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Margherita",
+    "category": "Pizza",
+    "description": "Mozzarella, basil, and our slow-cooked tomato sauce.",
+    "price": 299,
+    "image": "/src/assets/images/food/pizza/classic-margherita-1.jpg",
+    "vegetarian": true,
+    "popular": true,
+    "rating": 4.9,
+    "gallery": [
+      "/src/assets/images/food/pizza/classic-margherita-1.jpg",
+      "/src/assets/images/food/pizza/classic-margherita-2.jpg"
+    ],
+    "imageFallback": true
+  },
+  {
+    "id": 2,
+    "name": "Tandoori Chicken Pizza",
+    "category": "Pizza",
+    "description": "Smoky tandoori chicken with a creamy, spiced drizzle.",
+    "price": 389,
+    "image": "/src/assets/images/food/pizza/tandoori-chicken-pizza-1.jpg",
+    "vegetarian": false,
+    "popular": true,
+    "rating": 4.8,
+    "gallery": [
+      "/src/assets/images/food/pizza/tandoori-chicken-pizza-1.jpg",
+      "/src/assets/images/food/pizza/tandoori-chicken-pizza-2.jpg"
+    ],
+    "imageFallback": false
+  },
+  {
+    "id": 3,
+    "name": "Garden Veg Burger",
+    "category": "Burger",
+    "description": "A golden veggie patty, crisp lettuce, and house sauce.",
+    "price": 149,
+    "image": "/src/assets/images/food/burger/garden-veg-burger-1.jpg",
+    "vegetarian": true,
+    "popular": true,
+    "rating": 4.8,
+    "gallery": [
+      "/src/assets/images/food/burger/garden-veg-burger-1.jpg"
+    ],
+    "imageFallback": true
+  },
+  {
+    "id": 4,
+    "name": "Chicken Smash Burger",
+    "category": "Burger",
+    "description": "Juicy grilled chicken, pickles, and a toasted brioche bun.",
+    "price": 249,
+    "image": "/src/assets/images/food/burger/double-patty-2.jpg",
+    "vegetarian": false,
+    "popular": false,
+    "rating": 4.7,
+    "gallery": [
+      "/src/assets/images/food/burger/double-patty-2.jpg"
+    ],
+    "imageFallback": true
+  },
+  {
+    "id": 5,
+    "name": "Paneer Tikka Sandwich",
+    "category": "Sandwich",
+    "description": "Tandoori paneer, crunchy vegetables, and mint chutney.",
+    "price": 179,
+    "image": "/src/assets/images/food/sandwich/paneer-tikka-sandwich-1.jpg",
+    "vegetarian": true,
+    "popular": false,
+    "rating": 4.7,
+    "gallery": [
+      "/src/assets/images/food/sandwich/paneer-tikka-sandwich-1.jpg"
+    ],
+    "imageFallback": false
+  },
+  {
+    "id": 6,
+    "name": "Grilled Cheese Sandwich",
+    "category": "Sandwich",
+    "description": "Melted cheese and herbs tucked into golden toasted bread.",
+    "price": 149,
+    "image": "/src/assets/images/food/sandwich/grilled-cheese-sandwich-1.jpg",
+    "vegetarian": true,
+    "popular": false,
+    "rating": 4.6,
+    "gallery": [
+      "/src/assets/images/food/sandwich/grilled-cheese-sandwich-1.jpg",
+      "/src/assets/images/food/sandwich/grilled-cheese-sandwich-2.jpg"
+    ],
+    "imageFallback": false
+  },
+  {
+    "id": 7,
+    "name": "Crispy Veg Spring Rolls",
+    "category": "Chinese",
+    "description": "Crispy rolls packed with vegetables and served with dip.",
+    "price": 179,
+    "image": "/src/assets/images/food/chinese/crispy-veg-spring-rolls-1.jpg",
+    "vegetarian": true,
+    "popular": false,
+    "rating": 4.6,
+    "gallery": [
+      "/src/assets/images/food/chinese/crispy-veg-spring-rolls-1.jpg"
+    ],
+    "imageFallback": false
+  },
+  {
+    "id": 8,
+    "name": "Chilli Chicken Noodles",
+    "category": "Chinese",
+    "description": "Wok-tossed noodles with tender chicken and fresh chilli.",
+    "price": 229,
+    "image": "/src/assets/images/food/noodles/chilli-chicken-noodles-1.jpg",
+    "vegetarian": false,
+    "popular": true,
+    "rating": 4.9,
+    "gallery": [
+      "/src/assets/images/food/noodles/chilli-chicken-noodles-1.jpg",
+      "/src/assets/images/food/noodles/chilli-chicken-noodles-2.jpg"
+    ],
+    "imageFallback": false
+  },
+  {
+    "id": 9,
+    "name": "Paneer Butter Masala",
+    "category": "Indian",
+    "description": "Soft paneer in a rich, buttery tomato gravy.",
+    "price": 289,
+    "image": "/src/assets/images/food/north-indian/paneer-butter-masala-1.jpg",
+    "vegetarian": true,
+    "popular": true,
+    "rating": 4.9,
+    "gallery": [
+      "/src/assets/images/food/north-indian/paneer-butter-masala-1.jpg",
+      "/src/assets/images/food/north-indian/paneer-butter-masala-2.jpg"
+    ],
+    "imageFallback": false
+  },
+  {
+    "id": 10,
+    "name": "Chicken Kathi Roll",
+    "category": "Indian",
+    "description": "Spiced chicken, crunchy onions, and chutney in a flaky roll.",
+    "price": 199,
+    "image": "/src/assets/images/food/rolls/chicken-kathi-roll-1.jpg",
+    "vegetarian": false,
+    "popular": true,
+    "rating": 4.8,
+    "gallery": [
+      "/src/assets/images/food/rolls/chicken-kathi-roll-1.jpg"
+    ],
+    "imageFallback": false
+  },
+  {
+    "id": 11,
+    "name": "Masala Fried Chicken",
+    "category": "Indian",
+    "description": "Crispy, juicy chicken with a fragrant Indian spice blend.",
+    "price": 269,
+    "image": "/src/assets/images/food/tandoori/masala-fried-chicken-1.jpg",
+    "vegetarian": false,
+    "popular": false,
+    "rating": 4.6,
+    "gallery": [
+      "/src/assets/images/food/tandoori/masala-fried-chicken-1.jpg"
+    ],
+    "imageFallback": true
+  },
+  {
+    "id": 12,
+    "name": "Mango Lassi",
+    "category": "Drinks",
+    "description": "A cool, creamy mango-yoghurt shake with a hint of cardamom.",
+    "price": 99,
+    "image": "/src/assets/images/food/beverages/mango-lassi-1.jpg",
+    "vegetarian": true,
+    "popular": false,
+    "rating": 4.8,
+    "gallery": [
+      "/src/assets/images/food/beverages/mango-lassi-1.jpg"
+    ],
+    "imageFallback": false
+  },
+  {
+    "id": 13,
+    "name": "Fresh Lime Soda",
+    "category": "Drinks",
+    "description": "Fresh lime, sparkling soda, and a little sunshine.",
+    "price": 79,
+    "image": "/src/assets/images/food/beverages/fresh-lime-soda-1.jpg",
+    "vegetarian": true,
+    "popular": false,
+    "rating": 4.5,
+    "gallery": [
+      "/src/assets/images/food/beverages/fresh-lime-soda-1.jpg"
+    ],
+    "imageFallback": true
+  },
+  {
+    "id": 14,
+    "name": "Chocolate Brownie",
+    "category": "Desserts",
+    "description": "A fudgy, rich chocolate brownie baked to satisfy.",
+    "price": 129,
+    "image": "/src/assets/images/food/desserts/chocolate-brownie-1.jpg",
+    "vegetarian": true,
+    "popular": true,
+    "rating": 4.9,
+    "gallery": [
+      "/src/assets/images/food/desserts/chocolate-brownie-1.jpg",
+      "/src/assets/images/food/desserts/chocolate-brownie-2.jpg"
+    ],
+    "imageFallback": false
+  },
+  {
+    "id": 15,
+    "name": "Gulab Jamun",
+    "category": "Desserts",
+    "description": "Soft milk dumplings soaked in warm cardamom syrup.",
+    "price": 89,
+    "image": "/src/assets/images/food/desserts/gulab-jamun-1.jpg",
+    "vegetarian": true,
+    "popular": false,
+    "rating": 4.7,
+    "gallery": [
+      "/src/assets/images/food/desserts/gulab-jamun-1.jpg",
+      "/src/assets/images/food/desserts/gulab-jamun-2.png"
+    ],
+    "imageFallback": false
+  }
+]

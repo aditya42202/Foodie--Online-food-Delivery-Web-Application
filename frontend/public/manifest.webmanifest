@@ -1,0 +1,12 @@
+{
+  "name": "Foodie",
+  "short_name": "Foodie",
+  "description": "Fresh food ordering and restaurant discovery.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fffaf0",
+  "theme_color": "#e4572e",
+  "icons": [
+    { "src": "/images/foodie-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

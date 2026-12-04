@@ -1,0 +1,405 @@
+{
+  "1": {
+    "logo": "logos/the-pizza-yard.svg",
+    "banner": "banners/the-pizza-yard.jpg",
+    "gallery": [
+      "food/pizza/cheese-burst-2.jpg",
+      "food/pizza/classic-margherita-1.jpg",
+      "food/pizza/classic-margherita-2.jpg"
+    ],
+    "bannerFoodPath": "food/pizza/cheese-burst-1.jpg",
+    "cuisineCategories": [
+      "Pizza",
+      "Pasta"
+    ]
+  },
+  "2": {
+    "logo": "logos/burger-barn.svg",
+    "banner": "banners/burger-barn.jpg",
+    "gallery": [
+      "food/burger/aloo-tikki-2.jpg",
+      "food/burger/cheese-burger-1.jpg",
+      "food/burger/cheese-burger-2.jpg"
+    ],
+    "bannerFoodPath": "food/burger/aloo-tikki-1.jpg",
+    "cuisineCategories": [
+      "Burger"
+    ]
+  },
+  "3": {
+    "logo": "logos/wok-roll.svg",
+    "banner": "banners/wok-roll.jpg",
+    "gallery": [
+      "food/chinese/chilli-chicken-2.jpg",
+      "food/chinese/crispy-veg-spring-rolls-1.jpg",
+      "food/chinese/fried-rice-1.jpg"
+    ],
+    "bannerFoodPath": "food/chinese/chilli-chicken-1.jpg",
+    "cuisineCategories": [
+      "Chinese"
+    ]
+  },
+  "4": {
+    "logo": "logos/royal-biryani.svg",
+    "banner": "banners/royal-biryani.jpg",
+    "gallery": [
+      "food/biryani/chicken-biryani-2.jpg",
+      "food/biryani/egg-biryani-1.jpg",
+      "food/biryani/egg-biryani-2.jpg"
+    ],
+    "bannerFoodPath": "food/biryani/chicken-biryani-1.jpg",
+    "cuisineCategories": [
+      "Biryani"
+    ]
+  },
+  "5": {
+    "logo": "logos/sweet-spot.svg",
+    "banner": "banners/sweet-spot.jpg",
+    "gallery": [
+      "food/desserts/cheesecake-2.jpg",
+      "food/desserts/chocolate-brownie-1.jpg",
+      "food/desserts/chocolate-brownie-2.jpg"
+    ],
+    "bannerFoodPath": "food/desserts/cheesecake-1.jpg",
+    "cuisineCategories": [
+      "Desserts",
+      "Beverages"
+    ]
+  },
+  "6": {
+    "logo": "logos/punjabi-tadka.svg",
+    "banner": "banners/punjabi-tadka.jpg",
+    "gallery": [
+      "food/north-indian/chicken-curry-2.jpg",
+      "food/north-indian/chole-masala-1.jpg",
+      "food/north-indian/chole-masala-2.jpg"
+    ],
+    "bannerFoodPath": "food/north-indian/chicken-curry-1.jpg",
+    "cuisineCategories": [
+      "North Indian"
+    ]
+  },
+  "7": {
+    "logo": "logos/south-spice.svg",
+    "banner": "banners/south-spice.jpg",
+    "gallery": [
+      "food/south-indian/idli-sambar-2.jpg",
+      "food/south-indian/masala-dosa-1.jpg",
+      "food/south-indian/masala-dosa-2.jpg"
+    ],
+    "bannerFoodPath": "food/south-indian/idli-sambar-1.jpg",
+    "cuisineCategories": [
+      "South Indian"
+    ]
+  },
+  "8": {
+    "logo": "logos/the-chinese-wok.svg",
+    "banner": "banners/the-chinese-wok.jpg",
+    "gallery": [
+      "food/chinese/chilli-chicken-1.jpg",
+      "food/chinese/crispy-veg-spring-rolls-1.jpg",
+      "food/chinese/fried-rice-1.jpg"
+    ],
+    "bannerFoodPath": "food/chinese/chilli-chicken-2.jpg",
+    "cuisineCategories": [
+      "Chinese",
+      "Noodles"
+    ]
+  },
+  "9": {
+    "logo": "logos/rolls-junction.svg",
+    "banner": "banners/rolls-junction.jpg",
+    "gallery": [
+      "food/rolls/paneer-roll-2.jpg",
+      "food/rolls/egg-roll-1.jpg",
+      "food/rolls/egg-roll-2.jpg"
+    ],
+    "bannerFoodPath": "food/rolls/chicken-kathi-roll-1.jpg",
+    "cuisineCategories": [
+      "Rolls",
+      "Street Food"
+    ]
+  },
+  "10": {
+    "logo": "logos/momos-house.svg",
+    "banner": "banners/momos-house.jpg",
+    "gallery": [
+      "food/momos/chicken-momos-2.jpg",
+      "food/momos/tandoori-momos-2.jpg",
+      "food/momos/paneer-momos-1.jpg"
+    ],
+    "bannerFoodPath": "food/momos/chicken-momos-1.jpg",
+    "cuisineCategories": [
+      "Momos",
+      "Chinese"
+    ]
+  },
+  "11": {
+    "logo": "logos/kebab-express.svg",
+    "banner": "banners/kebab-express.jpg",
+    "gallery": [
+      "food/kebab/galouti-kebab-1.jpg",
+      "food/kebab/galouti-kebab-2.jpg",
+      "food/kebab/paneer-kebab-1.jpg"
+    ],
+    "bannerFoodPath": "food/kebab/chicken-chap-1.jpg",
+    "cuisineCategories": [
+      "Kebab",
+      "Tandoori"
+    ]
+  },
+  "12": {
+    "logo": "logos/sharma-chaat-corner.svg",
+    "banner": "banners/sharma-chaat-corner.jpg",
+    "gallery": [
+      "food/chaat/aloo-tikki-chaat-2.jpg",
+      "food/chaat/bhel-puri-1.jpg",
+      "food/chaat/bhel-puri-2.jpg"
+    ],
+    "bannerFoodPath": "food/chaat/aloo-tikki-chaat-1.jpg",
+    "cuisineCategories": [
+      "Chaat",
+      "Street Food"
+    ]
+  },
+  "13": {
+    "logo": "logos/healthy-bites.svg",
+    "banner": "banners/healthy-bites.jpg",
+    "gallery": [
+      "food/bakery/butter-croissant-2.jpg",
+      "food/bakery/chocolate-muffin-1.jpg",
+      "food/bakery/chocolate-muffin-2.jpg"
+    ],
+    "bannerFoodPath": "food/bakery/butter-croissant-1.jpg",
+    "cuisineCategories": []
+  },
+  "14": {
+    "logo": "logos/cake-studio.svg",
+    "banner": "banners/cake-studio.jpg",
+    "gallery": [
+      "food/bakery/butter-croissant-1.jpg",
+      "food/bakery/chocolate-muffin-1.jpg",
+      "food/bakery/chocolate-muffin-2.jpg"
+    ],
+    "bannerFoodPath": "food/bakery/butter-croissant-2.jpg",
+    "cuisineCategories": [
+      "Bakery",
+      "Cakes"
+    ]
+  },
+  "15": {
+    "logo": "logos/coffee-culture.svg",
+    "banner": "banners/coffee-culture.jpg",
+    "gallery": [
+      "food/beverages/cold-coffee-2.jpg",
+      "food/beverages/fresh-lime-soda-1.jpg",
+      "food/beverages/mango-lassi-1.jpg"
+    ],
+    "bannerFoodPath": "food/beverages/cold-coffee-1.jpg",
+    "cuisineCategories": [
+      "Beverages"
+    ]
+  },
+  "16": {
+    "logo": "logos/the-thali-house.svg",
+    "banner": "banners/the-thali-house.jpg",
+    "gallery": [
+      "food/north-indian/chicken-curry-1.jpg",
+      "food/north-indian/chole-masala-1.jpg",
+      "food/north-indian/chole-masala-2.jpg"
+    ],
+    "bannerFoodPath": "food/north-indian/chicken-curry-2.jpg",
+    "cuisineCategories": [
+      "North Indian",
+      "Thali"
+    ]
+  },
+  "17": {
+    "logo": "logos/pasta-palace.svg",
+    "banner": "banners/pasta-palace.jpg",
+    "gallery": [
+      "food/pasta/arrabbiata-pasta-2.jpg",
+      "food/pasta/creamy-mushroom-pasta-1.jpg",
+      "food/pasta/creamy-mushroom-pasta-2.jpg"
+    ],
+    "bannerFoodPath": "food/pasta/arrabbiata-pasta-1.jpg",
+    "cuisineCategories": [
+      "Pasta"
+    ]
+  },
+  "18": {
+    "logo": "logos/grill-masters.svg",
+    "banner": "banners/grill-masters.jpg",
+    "gallery": [
+      "food/tandoori/chicken-seekh-2.jpg",
+      "food/tandoori/paneer-tikka-2.jpg",
+      "food/tandoori/masala-fried-chicken-1.jpg"
+    ],
+    "bannerFoodPath": "food/tandoori/chicken-seekh-1.jpg",
+    "cuisineCategories": [
+      "Tandoori",
+      "Seafood"
+    ]
+  },
+  "19": {
+    "logo": "logos/dosa-point.svg",
+    "banner": "banners/dosa-point.jpg",
+    "gallery": [
+      "food/south-indian/idli-sambar-1.jpg",
+      "food/south-indian/masala-dosa-1.jpg",
+      "food/south-indian/masala-dosa-2.jpg"
+    ],
+    "bannerFoodPath": "food/south-indian/idli-sambar-2.jpg",
+    "cuisineCategories": [
+      "South Indian"
+    ]
+  },
+  "20": {
+    "logo": "logos/sandwich-hub.svg",
+    "banner": "banners/sandwich-hub.jpg",
+    "gallery": [
+      "food/sandwich/club-sandwich-2.jpg",
+      "food/sandwich/corn-sandwich-1.jpeg",
+      "food/sandwich/corn-sandwich-2.jpg"
+    ],
+    "bannerFoodPath": "food/sandwich/club-sandwich-1.jpg",
+    "cuisineCategories": [
+      "Sandwich"
+    ]
+  },
+  "21": {
+    "logo": "logos/paratha-junction.svg",
+    "banner": "banners/paratha-junction.jpg",
+    "gallery": [
+      "food/paratha/aloo-paratha-2.jpg",
+      "food/paratha/laccha-paratha-1.jpg",
+      "food/paratha/laccha-paratha-2.jpg"
+    ],
+    "bannerFoodPath": "food/paratha/aloo-paratha-1.jpg",
+    "cuisineCategories": [
+      "Paratha",
+      "North Indian"
+    ]
+  },
+  "22": {
+    "logo": "logos/biryani-blues.svg",
+    "banner": "banners/biryani-blues.jpg",
+    "gallery": [
+      "food/biryani/chicken-biryani-1.jpg",
+      "food/biryani/egg-biryani-1.jpg",
+      "food/biryani/egg-biryani-2.jpg"
+    ],
+    "bannerFoodPath": "food/biryani/chicken-biryani-2.jpg",
+    "cuisineCategories": [
+      "Biryani"
+    ]
+  },
+  "23": {
+    "logo": "logos/tandoori-nights.svg",
+    "banner": "banners/tandoori-nights.jpg",
+    "gallery": [
+      "food/tandoori/chicken-seekh-1.jpg",
+      "food/tandoori/paneer-tikka-2.jpg",
+      "food/tandoori/masala-fried-chicken-1.jpg"
+    ],
+    "bannerFoodPath": "food/tandoori/chicken-seekh-2.jpg",
+    "cuisineCategories": [
+      "Tandoori",
+      "Kebab"
+    ]
+  },
+  "24": {
+    "logo": "logos/ice-cream-world.svg",
+    "banner": "banners/ice-cream-world.jpg",
+    "gallery": [
+      "food/ice-cream/chocolate-scoop-1.jpg",
+      "food/ice-cream/chocolate-scoop-2.jpg",
+      "food/ice-cream/dry-fruit-sundae-1.jpg"
+    ],
+    "bannerFoodPath": "food/ice-cream/butter-scotch-scoop-1.jpg",
+    "cuisineCategories": [
+      "Ice Cream",
+      "Desserts"
+    ]
+  },
+  "25": {
+    "logo": "logos/food-factory.svg",
+    "banner": "banners/food-factory.jpg",
+    "gallery": [
+      "food/sandwich/club-sandwich-1.jpg",
+      "food/sandwich/corn-sandwich-1.jpeg",
+      "food/sandwich/corn-sandwich-2.jpg"
+    ],
+    "bannerFoodPath": "food/sandwich/club-sandwich-2.jpg",
+    "cuisineCategories": [
+      "Sandwich",
+      "Snacks"
+    ]
+  },
+  "26": {
+    "logo": "logos/chai-sutta-cafe.svg",
+    "banner": "banners/chai-sutta-cafe.jpg",
+    "gallery": [
+      "food/beverages/cold-coffee-1.jpg",
+      "food/beverages/fresh-lime-soda-1.jpg",
+      "food/beverages/mango-lassi-1.jpg"
+    ],
+    "bannerFoodPath": "food/beverages/cold-coffee-2.jpg",
+    "cuisineCategories": [
+      "Beverages"
+    ]
+  },
+  "27": {
+    "logo": "logos/dhaba-express.svg",
+    "banner": "banners/dhaba-express.jpg",
+    "gallery": [
+      "food/north-indian/chicken-curry-1.jpg",
+      "food/north-indian/chicken-curry-2.jpg",
+      "food/north-indian/chole-masala-2.jpg"
+    ],
+    "bannerFoodPath": "food/north-indian/chole-masala-1.jpg",
+    "cuisineCategories": [
+      "North Indian"
+    ]
+  },
+  "28": {
+    "logo": "logos/sweet-cravings.svg",
+    "banner": "banners/sweet-cravings.jpg",
+    "gallery": [
+      "food/desserts/cheesecake-1.jpg",
+      "food/desserts/chocolate-brownie-1.jpg",
+      "food/desserts/chocolate-brownie-2.jpg"
+    ],
+    "bannerFoodPath": "food/desserts/cheesecake-2.jpg",
+    "cuisineCategories": [
+      "Desserts",
+      "Bakery"
+    ]
+  },
+  "29": {
+    "logo": "logos/the-meal-box.svg",
+    "banner": "banners/the-meal-box.jpg",
+    "gallery": [
+      "food/thali/chicken-thali-2.jpg",
+      "food/thali/punjabi-thali-2.jpg",
+      "food/thali/south-indian-thali-1.jpg"
+    ],
+    "bannerFoodPath": "food/thali/chicken-thali-1.jpg",
+    "cuisineCategories": [
+      "Thali"
+    ]
+  },
+  "30": {
+    "logo": "logos/family-feast.svg",
+    "banner": "banners/family-feast.jpg",
+    "gallery": [
+      "food/thali/chicken-thali-1.jpg",
+      "food/thali/punjabi-thali-2.jpg",
+      "food/thali/south-indian-thali-1.jpg"
+    ],
+    "bannerFoodPath": "food/thali/chicken-thali-2.jpg",
+    "cuisineCategories": [
+      "Thali"
+    ]
+  }
+}
