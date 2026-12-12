@@ -32,7 +32,7 @@ $env:ENV_FILE=".env.development"  # development
 $env:ENV_FILE=".env.production"   # production
 ```
 
-The production template uses an external PostgreSQL host and HTTPS CORS origin. Replace every placeholder and keep secrets outside source control. On Render, set `UPLOAD_DIR=/tmp/foodie/uploads` or use the production template value. Render's `/tmp` storage is ephemeral; use persistent or object storage if uploaded images must survive restarts or redeploys.
+On Render, set `CORS_ORIGINS=https://foodie-online-food-delivery-web-application-bqqgx8fue.vercel.app` and `UPLOAD_DIR=/tmp/foodie/uploads`. Render's `/tmp` storage is ephemeral; use persistent or object storage if uploaded images must survive restarts or redeploys.
 
 Apply database migrations and start the API:
 
@@ -51,7 +51,7 @@ From the project root:
 npm install
 ```
 
-The default API base is `http://localhost:8000/api/v1`. To override it, create a root `.env.local` file:
+`frontend/.env` sets `VITE_API_BASE_URL` to the Render API URL for both development and production builds. To override it, edit that file or set the variable in the deployment environment:
 
 ```text
 VITE_API_BASE_URL=http://localhost:8000/api/v1
