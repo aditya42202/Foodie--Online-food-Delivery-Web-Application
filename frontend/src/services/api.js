@@ -17,6 +17,9 @@ export function setAccessToken(token) {
 
 export function resolveAssetUrl(url) {
   if (!url) return '';
+  if (url.startsWith('/src/')) {
+    return new URL(url, window.location.origin).href;
+  }
   return new URL(url, `${API_ORIGIN}/`).href;
 }
 

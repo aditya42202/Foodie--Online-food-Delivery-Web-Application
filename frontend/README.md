@@ -22,6 +22,17 @@ Copy-Item .env.example .env
 
 Edit `backend/.env` and set `DATABASE_URL` to the PostgreSQL connection string and `JWT_SECRET_KEY` to a long, unique secret. Keep `.env` private. `CORS_ORIGINS` defaults to the local frontend origins on ports 5173 and 5174 (`localhost` and `127.0.0.1`); update it if the frontend uses a different origin. For production, enable secure refresh cookies and serve the frontend and API over HTTPS.
 
+For separate environment files:
+
+```powershell
+Copy-Item .env.development.example .env.development
+Copy-Item .env.production.example .env.production
+$env:ENV_FILE=".env.development"  # development
+$env:ENV_FILE=".env.production"   # production
+```
+
+The production template uses an external PostgreSQL host and HTTPS CORS origin. Replace every placeholder and keep secrets outside source control.
+
 Apply database migrations and start the API:
 
 ```powershell
