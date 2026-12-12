@@ -1,5 +1,6 @@
 import os
 from functools import lru_cache
+from pathlib import Path
 from typing import Annotated
 
 from pydantic import field_validator
@@ -29,7 +30,7 @@ class Settings(BaseSettings):
     razorpay_key_id: str | None = None
     razorpay_key_secret: str | None = None
     razorpay_webhook_secret: str | None = None
-    upload_directory: str = "uploads"
+    upload_dir: Path = Path("/tmp/foodie/uploads")
     max_upload_bytes: int = 5 * 1024 * 1024
 
     model_config = SettingsConfigDict(

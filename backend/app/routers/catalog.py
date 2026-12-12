@@ -1,6 +1,5 @@
 import uuid
 from decimal import Decimal
-from pathlib import Path
 
 from fastapi import APIRouter, Depends, File, HTTPException, Query, Response, UploadFile, status
 from sqlalchemy.exc import IntegrityError
@@ -304,7 +303,7 @@ async def upload_product_image(
     extension, signature = image_type
     if not contents.startswith(signature) or (file.content_type == "image/webp" and contents[8:12] != b"WEBP"):
         raise HTTPException(status_code=400, detail="The uploaded file does not match its declared image type.")
-    directory = Path(settings.upload_directory) / "products"
+    directory = settings.upload_dir / "products"
     directory.mkdir(parents=True, exist_ok=True)
     filename = f"{uuid.uuid4().hex}{extension}"
     target = directory / filename

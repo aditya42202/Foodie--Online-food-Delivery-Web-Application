@@ -17,10 +17,11 @@ cd backend
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
-Copy-Item .env.example .env
+Copy-Item .env.development.example .env.development
+$env:ENV_FILE=".env.development"
 ```
 
-Edit `backend/.env` and set `DATABASE_URL` to the PostgreSQL connection string and `JWT_SECRET_KEY` to a long, unique secret. Keep `.env` private. `CORS_ORIGINS` defaults to the local frontend origins on ports 5173 and 5174 (`localhost` and `127.0.0.1`); update it if the frontend uses a different origin. For production, enable secure refresh cookies and serve the frontend and API over HTTPS.
+Edit `backend/.env.development` and set `DATABASE_URL` to the PostgreSQL connection string and `JWT_SECRET_KEY` to a long, unique secret. Keep environment files private. `UPLOAD_DIR=uploads` stores development uploads in `backend/uploads`. `CORS_ORIGINS` defaults to the local frontend origins on ports 5173 and 5174 (`localhost` and `127.0.0.1`); update it if the frontend uses a different origin. For production, enable secure refresh cookies and serve the frontend and API over HTTPS.
 
 For separate environment files:
 
@@ -31,7 +32,7 @@ $env:ENV_FILE=".env.development"  # development
 $env:ENV_FILE=".env.production"   # production
 ```
 
-The production template uses an external PostgreSQL host and HTTPS CORS origin. Replace every placeholder and keep secrets outside source control.
+The production template uses an external PostgreSQL host and HTTPS CORS origin. Replace every placeholder and keep secrets outside source control. On Render, set `UPLOAD_DIR=/tmp/foodie/uploads` or use the production template value. Render's `/tmp` storage is ephemeral; use persistent or object storage if uploaded images must survive restarts or redeploys.
 
 Apply database migrations and start the API:
 

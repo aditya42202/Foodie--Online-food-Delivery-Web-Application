@@ -1,5 +1,3 @@
-from pathlib import Path
-
 from fastapi import FastAPI, HTTPException, status
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
@@ -39,7 +37,7 @@ for router in (
 ):
     app.include_router(router, prefix=prefix)
 
-upload_path = Path(settings.upload_directory)
+upload_path = settings.upload_dir
 upload_path.mkdir(parents=True, exist_ok=True)
 app.mount("/uploads", StaticFiles(directory=upload_path), name="uploads")
 
