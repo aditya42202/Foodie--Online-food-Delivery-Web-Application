@@ -8,18 +8,10 @@ from app.config import settings
 from app.database import engine
 from app.routers import addresses, admin, auth, catalog, delivery, engagement, orders, owner, payments, shopping
 
-app = FastAPI(
+fastapi_app = FastAPI(
     title=settings.app_name,
     version="1.0.0",
     description="Foodie REST API backed by PostgreSQL.",
-)
-
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=settings.cors_origins,
-    allow_credentials=True,
-    allow_methods=["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
-    allow_headers=["Authorization", "Content-Type", "X-Razorpay-Signature"],
 )
 
 prefix = settings.api_prefix
@@ -35,19 +27,19 @@ for router in (
     delivery.router,
     engagement.router,
 ):
-    app.include_router(router, prefix=prefix)
+    fastapi_app.include_router(router, prefix=prefix)
 
 upload_path = settings.upload_dir
 upload_path.mkdir(parents=True, exist_ok=True)
-app.mount("/uploads", StaticFiles(directory=upload_path), name="uploads")
+fastapi_app.mount("/uploads", StaticFiles(directory=upload_path), name="uploads")
 
 
-@app.get("/health")
+@fastapi_app.get("/health")
 def health():
     return {"status": "ok"}
 
 
-@app.get("/health/database")
+@fastapi_app.get("/health/database")
 def database_health():
     try:
         with engine.connect() as connection:
@@ -58,4 +50,13 @@ def database_health():
             detail="PostgreSQL is unavailable. Check DATABASE_URL and database status.",
         ) from error
     return {"status": "ok", "database": "postgresql"}
+
+
+app = CORSMiddleware(
+    app=fastapi_app,
+    allow_origins=settings.cors_origins,
+    allow_credentials=True,
+    allow_methods=["GET", "HEAD", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
+    allow_headers=["Authorization", "Content-Type", "X-Razorpay-Signature"],
+)
 

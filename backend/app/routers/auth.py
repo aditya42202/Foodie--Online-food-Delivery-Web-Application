@@ -40,8 +40,18 @@ def set_refresh_cookie(response: Response, token: str, expires_at: datetime) -> 
         expires=expires_at,
         httponly=True,
         secure=settings.refresh_cookie_secure,
-        samesite="lax",
+        samesite=settings.refresh_cookie_samesite,
         path=f"{settings.api_prefix}/auth",
+    )
+
+
+def clear_refresh_cookie(response: Response) -> None:
+    response.delete_cookie(
+        REFRESH_COOKIE,
+        path=f"{settings.api_prefix}/auth",
+        secure=settings.refresh_cookie_secure,
+        httponly=True,
+        samesite=settings.refresh_cookie_samesite,
     )
 
 
@@ -131,13 +141,7 @@ def logout(request: Request, response: Response, db: Session = Depends(get_db)):
         if stored and stored.revoked_at is None:
             stored.revoked_at = datetime.now(timezone.utc)
             db.commit()
-    response.delete_cookie(
-        REFRESH_COOKIE,
-        path=f"{settings.api_prefix}/auth",
-        secure=settings.refresh_cookie_secure,
-        httponly=True,
-        samesite="lax",
-    )
+    clear_refresh_cookie(response)
     return None
 
 
@@ -179,6 +183,6 @@ def change_password(
         RefreshToken.revoked_at.is_(None),
     ).update({RefreshToken.revoked_at: datetime.now(timezone.utc)})
     db.commit()
-    response.delete_cookie(REFRESH_COOKIE, path=f"{settings.api_prefix}/auth")
+    clear_refresh_cookie(response)
     return None
 

@@ -14,7 +14,8 @@ from sqlalchemy.pool import StaticPool
 from decimal import Decimal
 
 from app.database import Base, get_db
-from app.main import app
+from app.config import settings
+from app.main import app, fastapi_app
 from app.models import Address, Cart, CartItem, Product, Restaurant, User
 from app import models  # noqa: F401
 
@@ -32,7 +33,12 @@ def override_get_db():
         yield session
 
 
-app.dependency_overrides[get_db] = override_get_db
+fastapi_app.dependency_overrides[get_db] = override_get_db
+
+
+@fastapi_app.get("/__test__/unhandled-error")
+def unhandled_test_error():
+    raise RuntimeError("Test-only server error")
 
 
 def setup_function():
@@ -58,6 +64,58 @@ def test_production_frontend_origin_is_allowed_by_cors():
     assert response.status_code == 200
     assert response.headers["access-control-allow-origin"] == origin
     assert response.headers["access-control-allow-credentials"] == "true"
+
+
+def test_catalog_preflights_allow_production_frontend():
+    origin = "https://foodie-online-food-delivery-web-app.vercel.app"
+    paths = (
+        "/api/v1/coupons",
+        "/api/v1/food-categories",
+        "/api/v1/restaurant-categories",
+        "/api/v1/restaurants?limit=100",
+        "/api/v1/products?limit=100",
+    )
+    with TestClient(app) as client:
+        for path in paths:
+            response = client.options(
+                path,
+                headers={
+                    "Origin": origin,
+                    "Access-Control-Request-Method": "GET",
+                    "Access-Control-Request-Headers": "authorization,content-type",
+                },
+            )
+            assert response.status_code == 200
+            assert response.headers["access-control-allow-origin"] == origin
+            assert response.headers["access-control-allow-credentials"] == "true"
+            assert "GET" in response.headers["access-control-allow-methods"]
+
+
+def test_cors_headers_are_added_to_unhandled_error_responses():
+    origin = "https://foodie-online-food-delivery-web-app.vercel.app"
+    with TestClient(app, raise_server_exceptions=False) as client:
+        response = client.get("/__test__/unhandled-error", headers={"Origin": origin})
+
+    assert response.status_code == 500
+    assert response.headers["access-control-allow-origin"] == origin
+    assert response.headers["access-control-allow-credentials"] == "true"
+
+
+def test_refresh_cookie_can_be_configured_for_cross_site_production(monkeypatch):
+    monkeypatch.setattr(settings, "refresh_cookie_secure", True)
+    monkeypatch.setattr(settings, "refresh_cookie_samesite", "none")
+    with TestClient(app) as client:
+        response = client.post("/api/v1/auth/register", json={
+            "email": "secure-cookie@foodie-test.example.com",
+            "full_name": "Secure Cookie Customer",
+            "password": "a-strong-test-password",
+        })
+
+    assert response.status_code == 201, response.text
+    cookie = response.headers["set-cookie"].lower()
+    assert "httponly" in cookie
+    assert "secure" in cookie
+    assert "samesite=none" in cookie
 
 
 def test_registration_login_refresh_and_logout():

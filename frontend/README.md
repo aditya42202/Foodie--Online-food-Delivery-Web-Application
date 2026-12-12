@@ -21,7 +21,7 @@ Copy-Item .env.development.example .env.development
 $env:ENV_FILE=".env.development"
 ```
 
-Edit `backend/.env.development` and set `DATABASE_URL` to the PostgreSQL connection string and `JWT_SECRET_KEY` to a long, unique secret. Keep environment files private. `UPLOAD_DIR=uploads` stores development uploads in `backend/uploads`. `CORS_ORIGINS` defaults to the local frontend origins on ports 5173 and 5174 (`localhost` and `127.0.0.1`); update it if the frontend uses a different origin. For production, enable secure refresh cookies and serve the frontend and API over HTTPS.
+Edit `backend/.env.development` and set `DATABASE_URL` to the PostgreSQL connection string and `JWT_SECRET_KEY` to a long, unique secret. Keep environment files private. `UPLOAD_DIR=uploads` stores development uploads in `backend/uploads`. `CORS_ORIGINS` includes the production Vercel origin and local frontend origins on ports 5173 and 5174 (`localhost` and `127.0.0.1`); update it if the frontend uses a different origin.
 
 For separate environment files:
 
@@ -32,7 +32,7 @@ $env:ENV_FILE=".env.development"  # development
 $env:ENV_FILE=".env.production"   # production
 ```
 
-On Render, set `CORS_ORIGINS=https://foodie-online-food-delivery-web-app.vercel.app,https://foodie-online-food-delivery-web-application-bqqgx8fue.vercel.app` and `UPLOAD_DIR=/tmp/foodie/uploads`. Include the exact Vercel origin (scheme and hostname, with no trailing slash) in this comma-separated allowlist. Redeploy or restart the API after changing the environment variable. Render's `/tmp` storage is ephemeral; use persistent or object storage if uploaded images must survive restarts or redeploys.
+For the Render web service, use `backend` as the root directory and `pip install -r requirements.txt` as the build command. Set the Pre-Deploy Command to `alembic upgrade head` so the production database schema exists before the API handles requests, and use `uvicorn app.main:app --host 0.0.0.0 --port $PORT` as the start command. Set `DATABASE_URL` to the production PostgreSQL URL and `JWT_SECRET_KEY` to a long, unique secret. Also set `ENVIRONMENT=production`, `API_PREFIX=/api/v1`, `CORS_ORIGINS=https://foodie-online-food-delivery-web-app.vercel.app,https://foodie-online-food-delivery-web-application-bqqgx8fue.vercel.app`, `REFRESH_COOKIE_SECURE=true`, `REFRESH_COOKIE_SAMESITE=none`, and `UPLOAD_DIR=/tmp/foodie/uploads`. `SameSite=None` and `Secure` are both required for the refresh cookie because Vercel and Render are different sites. Redeploy or restart the API after changing environment variables. Render's `/tmp` storage is ephemeral; use persistent or object storage if uploaded images must survive restarts or redeploys.
 
 Apply database migrations and start the API:
 
@@ -41,29 +41,30 @@ alembic upgrade head
 uvicorn app.main:app --reload
 ```
 
-The API is available at `http://localhost:8000`; OpenAPI documentation is at `http://localhost:8000/docs`.
+The local API is available at `http://localhost:8000`; OpenAPI documentation is at `http://localhost:8000/docs`. The browser frontend route `/restaurants` is served by Vercel's SPA rewrite; API catalog routes, including restaurant listing, use the `/api/v1` prefix.
 
 ## Configure and run the frontend
 
 From the project root:
 
 ```powershell
+cd frontend
 npm install
 ```
 
-`frontend/.env` sets `VITE_API_BASE_URL` to the Render API URL for both development and production builds. To override it, edit that file or set the variable in the deployment environment:
+For Vercel, set the project root directory to `frontend`, the build command to `npm run build`, the output directory to `dist`, and the environment variable `VITE_API_BASE_URL` to `https://foodie-ldmk.onrender.com/api/v1` for every deployed environment. Vite embeds this value at build time, so redeploy after changing it. The application defaults to this production API URL if the variable is omitted. For local development, set `VITE_API_BASE_URL` in an untracked `frontend/.env.local` file:
 
 ```text
 VITE_API_BASE_URL=http://localhost:8000/api/v1
 ```
 
-Then start the frontend:
+Then start the frontend from `frontend`:
 
 ```powershell
 npm run dev
 ```
 
-Production build:
+Production build from `frontend`:
 
 ```powershell
 npm run build
