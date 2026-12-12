@@ -32,9 +32,9 @@ $env:ENV_FILE=".env.development"  # development
 $env:ENV_FILE=".env.production"   # production
 ```
 
-For the Render web service, use `backend` as the root directory and `pip install -r requirements.txt` as the build command. Set the Pre-Deploy Command to `alembic upgrade head` so the production database schema exists before the API handles requests, and use `uvicorn app.main:app --host 0.0.0.0 --port $PORT` as the start command. Set `DATABASE_URL` to the production PostgreSQL URL and `JWT_SECRET_KEY` to a long, unique secret. Also set `ENVIRONMENT=production`, `API_PREFIX=/api/v1`, `CORS_ORIGINS=https://foodie-online-food-delivery-web-app.vercel.app,https://foodie-online-food-delivery-web-application-bqqgx8fue.vercel.app`, `REFRESH_COOKIE_SECURE=true`, `REFRESH_COOKIE_SAMESITE=none`, and `UPLOAD_DIR=/tmp/foodie/uploads`. `SameSite=None` and `Secure` are both required for the refresh cookie because Vercel and Render are different sites. Redeploy or restart the API after changing environment variables. Render's `/tmp` storage is ephemeral; use persistent or object storage if uploaded images must survive restarts or redeploys.
+The repository-root `render.yaml` defines the existing `foodie-ldmk` web service: root directory `backend`, build command `pip install -r requirements.txt`, pre-deploy migration `alembic upgrade head`, and start command `uvicorn app.main:app --host 0.0.0.0 --port $PORT`. Connect/sync this Blueprint with the existing Render service rather than creating a second API. Set `DATABASE_URL` to the Render PostgreSQL **Internal Database URL** and `JWT_SECRET_KEY` to a long, unique secret in the Render dashboard; neither value belongs in source control. The settings accept Render's `postgres://`/`postgresql://` URL schemes and select the installed psycopg 3 driver. `render.yaml` also sets `ENVIRONMENT=production`, `API_PREFIX=/api/v1`, the Vercel CORS origins, `REFRESH_COOKIE_SECURE=true`, `REFRESH_COOKIE_SAMESITE=none`, and `UPLOAD_DIR=/tmp/foodie/uploads`. `SameSite=None` and `Secure` are both required for the refresh cookie because Vercel and Render are different sites. Pre-deploy commands require a Render instance plan that supports them; on a free instance, run `alembic upgrade head` from the Render Shell before starting the API. Render's `/tmp` storage is ephemeral; use persistent or object storage if uploaded images must survive restarts or redeploys.
 
-Apply database migrations and start the API:
+Apply database migrations and start the API locally:
 
 ```powershell
 alembic upgrade head
@@ -97,4 +97,4 @@ Backend tests use an isolated in-memory SQLite database, not production data or 
 .\.venv\Scripts\python.exe -m pytest -q
 ```
 
-The frontend production build is checked with `npm run build` from the project root.
+The frontend production build is checked with `npm run build` from `frontend`.

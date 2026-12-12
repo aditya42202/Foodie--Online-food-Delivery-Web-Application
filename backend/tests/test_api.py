@@ -1,4 +1,5 @@
 import os
+from pathlib import Path
 
 os.environ.setdefault("DATABASE_URL", "postgresql+psycopg://test:test@localhost:5432/foodie_test")
 os.environ.setdefault("JWT_SECRET_KEY", "test-only-signing-key-that-is-not-used-outside-tests")
@@ -8,13 +9,17 @@ os.environ.setdefault(
 )
 
 from fastapi.testclient import TestClient
-from sqlalchemy import create_engine
+from alembic import command
+from alembic.autogenerate import compare_metadata
+from alembic.config import Config
+from alembic.migration import MigrationContext
+from sqlalchemy import create_engine, text
 from sqlalchemy.orm import sessionmaker
 from sqlalchemy.pool import StaticPool
 from decimal import Decimal
 
 from app.database import Base, get_db
-from app.config import settings
+from app.config import Settings, settings
 from app.main import app, fastapi_app
 from app.models import Address, Cart, CartItem, Product, Restaurant, User
 from app import models  # noqa: F401
@@ -66,6 +71,51 @@ def test_production_frontend_origin_is_allowed_by_cors():
     assert response.headers["access-control-allow-credentials"] == "true"
 
 
+def test_render_postgres_urls_use_installed_psycopg_driver():
+    for url in (
+        "postgres://foodie:secret@db.example.com/foodie",
+        "postgresql://foodie:secret@db.example.com/foodie",
+    ):
+        configured = Settings(
+            database_url=url,
+            jwt_secret_key="test-only-signing-key",
+        )
+        assert configured.database_url.startswith("postgresql+psycopg://")
+
+
+def test_alembic_migrations_match_all_registered_models(tmp_path, monkeypatch):
+    assert len(models.__all__) == len(Base.metadata.tables)
+    database_path = tmp_path / "migration-test.sqlite"
+    database_url = f"sqlite:///{database_path.as_posix()}"
+    monkeypatch.setattr(settings, "database_url", database_url)
+    config = Config(str(Path(__file__).parents[1] / "alembic.ini"))
+
+    command.upgrade(config, "56abfe0de298")
+    migration_engine = create_engine(database_url)
+    with migration_engine.begin() as connection:
+        connection.execute(text("INSERT INTO roles (id, name) VALUES (1, 'customer')"))
+        connection.execute(text(
+            "INSERT INTO users (id, role_id, email, full_name, password_hash) "
+            "VALUES (1, 1, 'migration@foodie-test.example.com', 'Migration Test', 'test-hash')"
+        ))
+        connection.execute(text("INSERT INTO carts (id, user_id) VALUES (1, 1)"))
+    migration_engine.dispose()
+
+    command.upgrade(config, "head")
+    migration_engine = create_engine(database_url)
+    try:
+        with migration_engine.connect() as connection:
+            differences = compare_metadata(MigrationContext.configure(connection), Base.metadata)
+            saved_cart = connection.execute(
+                text("SELECT id, coupon_id FROM carts WHERE id = 1")
+            ).one()
+    finally:
+        migration_engine.dispose()
+
+    assert differences == []
+    assert saved_cart == (1, None)
+
+
 def test_catalog_preflights_allow_production_frontend():
     origin = "https://foodie-online-food-delivery-web-app.vercel.app"
     paths = (
@@ -89,6 +139,21 @@ def test_catalog_preflights_allow_production_frontend():
             assert response.headers["access-control-allow-origin"] == origin
             assert response.headers["access-control-allow-credentials"] == "true"
             assert "GET" in response.headers["access-control-allow-methods"]
+
+
+def test_catalog_apis_succeed_with_complete_test_schema():
+    paths = (
+        "/api/v1/coupons",
+        "/api/v1/food-categories",
+        "/api/v1/restaurant-categories",
+        "/api/v1/restaurants?limit=100",
+        "/api/v1/products?limit=100",
+    )
+    with TestClient(app) as client:
+        for path in paths:
+            response = client.get(path)
+            assert response.status_code == 200, f"{path}: {response.text}"
+            assert response.json() == []
 
 
 def test_cors_headers_are_added_to_unhandled_error_responses():

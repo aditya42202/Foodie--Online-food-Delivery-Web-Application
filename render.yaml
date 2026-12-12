@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: foodie-ldmk
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    preDeployCommand: alembic upgrade head
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health/database
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: JWT_SECRET_KEY
+        sync: false
+      - key: ENVIRONMENT
+        value: production
+      - key: API_PREFIX
+        value: /api/v1
+      - key: CORS_ORIGINS
+        value: https://foodie-online-food-delivery-web-app.vercel.app,https://foodie-online-food-delivery-web-application-bqqgx8fue.vercel.app
+      - key: REFRESH_COOKIE_SECURE
+        value: "true"
+      - key: REFRESH_COOKIE_SAMESITE
+        value: none
+      - key: UPLOAD_DIR
+        value: /tmp/foodie/uploads
