@@ -2,7 +2,10 @@ import os
 
 os.environ.setdefault("DATABASE_URL", "postgresql+psycopg://test:test@localhost:5432/foodie_test")
 os.environ.setdefault("JWT_SECRET_KEY", "test-only-signing-key-that-is-not-used-outside-tests")
-os.environ.setdefault("CORS_ORIGINS", "http://testserver")
+os.environ.setdefault(
+    "CORS_ORIGINS",
+    "http://testserver,https://foodie-online-food-delivery-web-app.vercel.app",
+)
 
 from fastapi.testclient import TestClient
 from sqlalchemy import create_engine
@@ -38,6 +41,23 @@ def setup_function():
 
 def teardown_function():
     Base.metadata.drop_all(bind=engine)
+
+
+def test_production_frontend_origin_is_allowed_by_cors():
+    origin = "https://foodie-online-food-delivery-web-app.vercel.app"
+    with TestClient(app) as client:
+        response = client.options(
+            "/api/v1/auth/refresh",
+            headers={
+                "Origin": origin,
+                "Access-Control-Request-Method": "POST",
+                "Access-Control-Request-Headers": "content-type",
+            },
+        )
+
+    assert response.status_code == 200
+    assert response.headers["access-control-allow-origin"] == origin
+    assert response.headers["access-control-allow-credentials"] == "true"
 
 
 def test_registration_login_refresh_and_logout():

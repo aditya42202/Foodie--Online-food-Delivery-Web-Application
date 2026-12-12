@@ -32,7 +32,7 @@ $env:ENV_FILE=".env.development"  # development
 $env:ENV_FILE=".env.production"   # production
 ```
 
-On Render, set `CORS_ORIGINS=https://foodie-online-food-delivery-web-application-bqqgx8fue.vercel.app` and `UPLOAD_DIR=/tmp/foodie/uploads`. Render's `/tmp` storage is ephemeral; use persistent or object storage if uploaded images must survive restarts or redeploys.
+On Render, set `CORS_ORIGINS=https://foodie-online-food-delivery-web-app.vercel.app,https://foodie-online-food-delivery-web-application-bqqgx8fue.vercel.app` and `UPLOAD_DIR=/tmp/foodie/uploads`. Include the exact Vercel origin (scheme and hostname, with no trailing slash) in this comma-separated allowlist. Redeploy or restart the API after changing the environment variable. Render's `/tmp` storage is ephemeral; use persistent or object storage if uploaded images must survive restarts or redeploys.
 
 Apply database migrations and start the API:
 
